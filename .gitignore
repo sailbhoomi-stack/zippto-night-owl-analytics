@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+app_backup.py
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+Thumbs.db
+~$*
