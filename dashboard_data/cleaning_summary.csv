@@ -1,0 +1,8 @@
+Stage,Rows
+Original dataset,340249
+After exact duplicate removal,339116
+After cross-system duplicate removal,336547
+After test order removal,335647
+Final delivered orders,316981
+Separate refund records,10005
+Excluded cancelled orders,8661

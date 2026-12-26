@@ -92,3 +92,14 @@ outputs.
 Bhoomi Sail
 
 Computer Engineering | Data Analytics
+
+
+## Dataset Access
+
+The original dataset was supplied by India AI Open.
+To reproduce the notebook, obtain the original dataset
+from the challenge portal and place the extracted
+files in the project directory.
+
+Dashboard-ready analytical data is included separately
+in dashboard_data/.

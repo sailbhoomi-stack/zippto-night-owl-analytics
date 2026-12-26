@@ -1,0 +1,7 @@
+Issue,Affected Rows,Resolution
+Exact duplicate rows,1133,Removed exact duplicates
+Cross-system duplicate orders,2569,Deduplicated after timestamp and city standardisation
+Inconsistent city names,102359,Mapped city aliases to canonical names
+UTC timestamps,102224,Converted UTC timestamps to IST
+Test orders,900,Excluded test orders after deduplication
+Negative refund records,10005,Separated and linked refunds to original orders
